@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090706">
+<meta name="description" content="IRONFORGE — premium performance gym with strength training, cardio, functional fitness and expert personal coaching. Demo website.">
+<meta property="og:title" content="IRONFORGE | Elite Performance Gym">
+<meta property="og:description" content="Precision-built equipment, expert coaching and a space designed to help you train with purpose.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/og.webp">
+<title>IRONFORGE | Elite Performance Gym</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="media/hero-poster.webp">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#home" aria-label="IRONFORGE home">IRON<span>FORGE</span></a>
+  <nav aria-label="Main">
+    <div class="menu" id="menu">
+      <a class="nav-link" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#facilities">Facilities</a>
+      <a class="nav-link" href="#programs">Programs</a>
+      <a class="nav-link" href="#trainers">Trainers</a>
+      <a class="nav-link" href="#membership">Membership</a>
+      <a class="nav-link" href="#contact">Contact</a>
+      <a class="btn primary sm" href="#membership">Join Now</a>
+    </div>
+  </nav>
+  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+</header>
+
+<main id="main">
+
+<section class="hero" id="home" aria-label="Welcome">
+  <div class="hero-media" id="heroMedia">
+    <video id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="media/hero-poster.webp" aria-hidden="true">
+      <source src="media/hero.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="overlay"></div>
+  <div class="glow"></div>
+  <div class="content" id="heroContent">
+    <div class="eyebrow">Elite Performance Club</div>
+    <h1>Forge your<br><span class="accent">strongest</span> self</h1>
+    <p class="subtitle">Precision-built equipment, expert coaching and a space designed to help you train with purpose. Your next level starts here.</p>
+    <div class="actions">
+      <a class="btn primary" href="#membership">Start your journey <span class="arr">→</span></a>
+      <a class="btn secondary" href="#about">Explore gym</a>
+    </div>
+  </div>
+  <div class="bottom-row">
+    <div class="stats">
+      <div class="stat"><strong>01</strong><span>Train with purpose</span></div>
+      <div class="stat"><strong>02</strong><span>Expert guidance</span></div>
+      <div class="stat"><strong>03</strong><span>Your next level</span></div>
+    </div>
+    <div class="scroll-cue">Scroll to explore</div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div class="about-img reveal"><img src="assets/img/about.webp" alt="Modern gym interior with training equipment (demo photo)" loading="lazy" width="1100" height="696"><div class="about-badge"><strong>Demo</strong><span>Est. year here</span></div></div>
+    <div class="about-copy">
+      <span class="tag reveal">About us</span>
+      <h2 class="reveal">Built for those who refuse to stand still.</h2>
+      <p class="reveal">Strength, conditioning and expert guidance in one focused training space. IRONFORGE is built around serious equipment, honest coaching and a no-nonsense training environment.</p>
+      <ul class="pillars reveal">
+        <li><div><b>Our mission</b><span>Help every member train with purpose, safely and consistently.</span></div></li>
+        <li><div><b>Training philosophy</b><span>Progressive overload, solid technique and discipline over shortcuts.</span></div></li>
+      </ul>
+      <div class="more" id="more"><p>Replace this paragraph with the gym's real story, founding year and values. All content on this demo site is placeholder text.</p></div>
+      <button class="btn secondary" id="moreBtn" type="button" aria-expanded="false" aria-controls="more" style="margin-top:20px"><span>Read more</span> <span class="arr" aria-hidden="true">→</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="facilities">
+  <div class="container">
+    <div class="head"><span class="tag reveal">Facilities</span><h2 class="reveal">Train in a space built for performance</h2><p class="lead reveal">Modern equipment and dedicated zones for every style of training.</p></div>
+    <div class="grid facilities">
+      <article class="fcard reveal"><img src="assets/img/facility-strength.webp" alt="Athletes training in a strength and conditioning space — demo photo" loading="lazy" width="800" height="565"><span class="num">01</span><div class="txt"><h3>Strength Training Area</h3><p>Racks, platforms and plate-loaded stations for heavy, focused lifting.</p></div></article>
+      <article class="fcard reveal"><img src="assets/img/facility-cardio.webp" alt="Gym cardio equipment — demo photo" loading="lazy" width="800" height="565"><span class="num">02</span><div class="txt"><h3>Cardio Zone</h3><p>Treadmills, bikes and rowers for endurance and conditioning.</p></div></article>
+      <article class="fcard reveal"><img src="assets/img/facility-personal.webp" alt="Coaching session in a gym — demo photo" loading="lazy" width="800" height="565"><span class="num">03</span><div class="txt"><h3>Personal Training</h3><p>Private coaching space for one-to-one programming.</p></div></article>
+      <article class="fcard reveal"><img src="assets/img/facility-functional.webp" alt="Athlete doing mobility training — demo photo" loading="lazy" width="800" height="565"><span class="num">04</span><div class="txt"><h3>Functional Training</h3><p>Open turf for sleds, kettlebells and movement work.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="programs">
+  <div class="container">
+    <div class="head"><span class="tag reveal">Training programs</span><h2 class="reveal">Programs for every goal</h2><p class="lead reveal">Structured training led by coaches, whether you want strength, size, stamina or movement.</p></div>
+    <div class="grid programs">
+      <article class="pcard reveal"><div class="pimg"><img src="assets/img/prog-strength.webp" alt="Strength Training — demo image" loading="lazy" width="800" height="560"></div><div class="body"><h3>Strength Training</h3><p>Build raw power with structured barbell and compound lifting blocks.</p><a class="link" href="#contact" data-program="Strength Training">Learn more <span aria-hidden="true">→</span></a></div></article>
+      <article class="pcard reveal"><div class="pimg"><img src="assets/img/prog-weight.webp" alt="Weight Training — demo image" loading="lazy" width="800" height="560"></div><div class="body"><h3>Weight Training</h3><p>Dumbbell and machine-based hypertrophy plans for lean muscle.</p><a class="link" href="#contact" data-program="Weight Training">Learn more <span aria-hidden="true">→</span></a></div></article>
+      <article class="pcard reveal"><div class="pimg"><img src="assets/img/prog-personal.webp" alt="Coaching session in a gym — demo photo" loading="lazy" width="800" height="560"></div><div class="body"><h3>Personal Training</h3><p>One-to-one coaching built around your goals and schedule.</p><a class="link" href="#contact" data-program="Personal Training">Learn more <span aria-hidden="true">→</span></a></div></article>
+      <article class="pcard reveal"><div class="pimg"><img src="assets/img/prog-functional.webp" alt="Functional Fitness — demo image" loading="lazy" width="800" height="560"></div><div class="body"><h3>Functional Fitness</h3><p>Movement-first sessions to improve mobility, balance and real-world strength.</p><a class="link" href="#contact" data-program="Functional Fitness">Learn more <span aria-hidden="true">→</span></a></div></article>
+      <article class="pcard reveal"><div class="pimg"><img src="assets/img/prog-cardio.webp" alt="Cardio Training — demo image" loading="lazy" width="800" height="560"></div><div class="body"><h3>Cardio Training</h3><p>Interval and endurance sessions to build stamina and burn fat.</p><a class="link" href="#contact" data-program="Cardio Training">Learn more <span aria-hidden="true">→</span></a></div></article>
+      <article class="pcard cta reveal"><span class="tag">Not sure where to start?</span><h3>Book a free consultation</h3><p>Tell us your goal and we'll point you to the right program.</p><a class="btn primary" href="#contact">Get in touch <span class="arr">→</span></a></article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="trainers">
+  <div class="container">
+    <div class="head"><span class="tag reveal">Expert trainers</span><h2 class="reveal">Coaches who push you further</h2><span class="demo-note reveal">Demo placeholders — add real trainer names and photos</span></div>
+    <div class="grid trainers">
+      <article class="tcard reveal"><div class="avatar"><img src="assets/img/trainer-1.webp" alt="Trainer portrait — demo photography" loading="lazy" width="600" height="720"><span class="ph">Demo image</span></div><div class="body"><h3>Trainer Name 01</h3><p class="role">Strength &amp; Conditioning</p><p>Demo bio — replace with the trainer's verified qualifications and experience.</p></div></article>
+      <article class="tcard reveal"><div class="avatar"><img src="assets/img/trainer-2.webp" alt="Athlete training — demo photography" loading="lazy" width="600" height="720"><span class="ph">Demo image</span></div><div class="body"><h3>Trainer Name 02</h3><p class="role">Bodybuilding &amp; Nutrition</p><p>Demo bio — replace with the trainer's verified qualifications and experience.</p></div></article>
+      <article class="tcard reveal"><div class="avatar"><img src="assets/img/trainer-3.webp" alt="Coaching session — demo photography" loading="lazy" width="600" height="720"><span class="ph">Demo image</span></div><div class="body"><h3>Trainer Name 03</h3><p class="role">Functional Fitness</p><p>Demo bio — replace with the trainer's verified qualifications and experience.</p></div></article>
+      <article class="tcard reveal"><div class="avatar"><img src="assets/img/trainer-4.webp" alt="Mobility training — demo photography" loading="lazy" width="600" height="720"><span class="ph">Demo image</span></div><div class="body"><h3>Trainer Name 04</h3><p class="role">Personal Coaching</p><p>Demo bio — replace with the trainer's verified qualifications and experience.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="membership">
+  <div class="container">
+    <div class="head center"><span class="tag reveal">Membership plans</span><h2 class="reveal">Choose your plan</h2><span class="demo-note reveal">Demo pricing — edit before publishing</span></div>
+    <div class="grid plans">
+      <article class="plan reveal"><h3>Basic Plan</h3><div class="price">₹ 0,000 <small>/ month</small></div><p class="sub">Essential access to get started. <em>(Demo price — editable)</em></p><ul><li>Gym floor access</li><li>Cardio &amp; strength zones</li><li>Locker access</li><li>Standard hours</li></ul><a class="btn secondary" href="#contact" data-plan="Basic Plan">Join now <span class="arr">→</span></a></article>
+      <article class="plan reveal featured"><span class="ribbon">Recommended</span><h3>Standard Plan</h3><div class="price">₹ 0,000 <small>/ month</small></div><p class="sub">Our best balance of value and support. <em>(Demo price — editable)</em></p><ul><li>Everything in Basic</li><li>Group fitness sessions</li><li>Starter workout plan</li><li>Extended hours</li></ul><a class="btn primary" href="#contact" data-plan="Standard Plan">Join now <span class="arr">→</span></a></article>
+      <article class="plan reveal"><h3>Premium Plan</h3><div class="price">₹ 0,000 <small>/ month</small></div><p class="sub">Complete coaching and full access. <em>(Demo price — editable)</em></p><ul><li>Everything in Standard</li><li>Personal training sessions</li><li>Custom nutrition guidance</li><li>Priority booking</li></ul><a class="btn secondary" href="#contact" data-plan="Premium Plan">Join now <span class="arr">→</span></a></article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="why">
+  <div class="container">
+    <div class="head"><span class="tag reveal">Why choose us</span><h2 class="reveal">The IRONFORGE difference</h2></div>
+    <div class="grid why">
+      <div class="item reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6M6 6v12M18 6v12M21 9v6M6 12h12"/></svg><h3>Modern Equipment</h3><p>Well-maintained, professional-grade machines and free weights.</p></div>
+      <div class="item reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><h3>Professional Guidance</h3><p>Certified coaching to keep your form safe and progress steady.</p></div>
+      <div class="item reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><h3>Training Environment</h3><p>A focused, motivating atmosphere built for serious training.</p></div>
+      <div class="item reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><h3>Flexible Membership</h3><p>Plans designed to fit your goals, budget and schedule.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="head"><span class="tag reveal">Gym gallery</span><h2 class="reveal">Inside the club</h2></div>
+    <div class="gallery" id="gallery">
+      <button class="gitem reveal" type="button" data-full="assets/img/gallery-1.webp" aria-label="View image: Gym floor"><img src="assets/img/gallery-1.webp" alt="Gym floor — demo image" loading="lazy" width="800" height="1000"></button>
+      <button class="gitem reveal" type="button" data-full="assets/img/gallery-2.webp" aria-label="View image: Cable station"><img src="assets/img/gallery-2.webp" alt="Cable station — demo image" loading="lazy" width="900" height="700"></button>
+      <button class="gitem reveal" type="button" data-full="assets/img/gallery-3.webp" aria-label="View image: Dumbbell rack"><img src="assets/img/gallery-3.webp" alt="Dumbbell rack — demo image" loading="lazy" width="900" height="700"></button>
+      <button class="gitem reveal" type="button" data-full="assets/img/gallery-4.webp" aria-label="View image: Training floor"><img src="assets/img/gallery-4.webp" alt="Training floor — demo image" loading="lazy" width="800" height="1000"></button>
+      <button class="gitem reveal" type="button" data-full="assets/img/gallery-5.webp" aria-label="View image: Lifting area"><img src="assets/img/gallery-5.webp" alt="Lifting area — demo image" loading="lazy" width="900" height="700"></button>
+      <button class="gitem reveal" type="button" data-full="assets/img/gallery-6.webp" aria-label="View image: Gym interior"><img src="assets/img/gallery-6.webp" alt="Gym interior — demo image" loading="lazy" width="900" height="700"></button>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="testimonials">
+  <div class="container">
+    <div class="head center"><span class="tag reveal">Testimonials</span><h2 class="reveal">What members say</h2><span class="demo-note reveal">Demo reviews — not real feedback</span></div>
+    <div class="slider reveal" id="slider" aria-roledescription="carousel" aria-label="Member testimonials">
+      <div class="track" id="track">
+        <div class="slide"><figure class="tcard2"><blockquote>Placeholder review — replace this with genuine, permission-approved feedback from a real member of the gym.</blockquote><figcaption class="who"><span class="ini" aria-hidden="true">01</span><div><b>Member Name 01</b><span>Demo testimonial</span></div></figcaption></figure></div>
+        <div class="slide"><figure class="tcard2"><blockquote>Placeholder review — replace this with genuine, permission-approved feedback from a real member of the gym.</blockquote><figcaption class="who"><span class="ini" aria-hidden="true">02</span><div><b>Member Name 02</b><span>Demo testimonial</span></div></figcaption></figure></div>
+        <div class="slide"><figure class="tcard2"><blockquote>Placeholder review — replace this with genuine, permission-approved feedback from a real member of the gym.</blockquote><figcaption class="who"><span class="ini" aria-hidden="true">03</span><div><b>Member Name 03</b><span>Demo testimonial</span></div></figcaption></figure></div>
+      </div>
+      <div class="dots" id="dots"><button class="dot" type="button" aria-label="Show testimonial 1"></button><button class="dot" type="button" aria-label="Show testimonial 2"></button><button class="dot" type="button" aria-label="Show testimonial 3"></button></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="head center"><span class="tag reveal">FAQ</span><h2 class="reveal">Questions, answered</h2></div>
+    <div class="faq-wrap reveal">
+      <h3 class="faq-group">Membership</h3>
+      <div class="faq"><h4 style="font:inherit"><button type="button" id="fq1" aria-expanded="false" aria-controls="fa1">How do I join?<span class="pm" aria-hidden="true"></span></button></h4><div class="ans" id="fa1" role="region" aria-labelledby="fq1"><p>Use the Join Now button or contact form and our team will guide you through sign-up. (Demo answer — edit.)</p></div></div>
+      <div class="faq"><h4 style="font:inherit"><button type="button" id="fq2" aria-expanded="false" aria-controls="fa2">Can I pause or cancel my membership?<span class="pm" aria-hidden="true"></span></button></h4><div class="ans" id="fa2" role="region" aria-labelledby="fq2"><p>Membership terms will be listed here once confirmed by the gym. (Demo answer — edit.)</p></div></div>
+      <h3 class="faq-group">Training</h3>
+      <div class="faq"><h4 style="font:inherit"><button type="button" id="fq3" aria-expanded="false" aria-controls="fa3">Do I need experience to start?<span class="pm" aria-hidden="true"></span></button></h4><div class="ans" id="fa3" role="region" aria-labelledby="fq3"><p>No. Programs can be tailored to every level, from complete beginner to advanced. (Demo answer — edit.)</p></div></div>
+      <div class="faq"><h4 style="font:inherit"><button type="button" id="fq4" aria-expanded="false" aria-controls="fa4">Can I book a personal trainer?<span class="pm" aria-hidden="true"></span></button></h4><div class="ans" id="fa4" role="region" aria-labelledby="fq4"><p>Yes — personal training is available. Details and availability to be confirmed. (Demo answer — edit.)</p></div></div>
+      <h3 class="faq-group">Timings &amp; facilities</h3>
+      <div class="faq"><h4 style="font:inherit"><button type="button" id="fq5" aria-expanded="false" aria-controls="fa5">What are the gym timings?<span class="pm" aria-hidden="true"></span></button></h4><div class="ans" id="fa5" role="region" aria-labelledby="fq5"><p>Opening hours: [Add real timings here]. (Demo placeholder.)</p></div></div>
+      <div class="faq"><h4 style="font:inherit"><button type="button" id="fq6" aria-expanded="false" aria-controls="fa6">Which facilities are available?<span class="pm" aria-hidden="true"></span></button></h4><div class="ans" id="fa6" role="region" aria-labelledby="fq6"><p>Strength area, cardio zone, functional training space and personal training area. Confirm exact list with the gym.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="contact">
+  <div class="container contact-grid">
+    <div>
+      <span class="tag reveal">Contact</span>
+      <h2 class="reveal">Ready to get started?</h2>
+      <p class="lead reveal">Send us a message or reach out on WhatsApp. All details below are placeholders.</p>
+      <div class="info reveal">
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><p><b>Phone</b><a href="tel:+910000000000"><span>+91 00000 00000 (placeholder)</span></a></p></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><p><b>Address</b><span>Your Gym Address, City, State (placeholder)</span></p></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p><b>Hours</b><span>[Add real opening hours]</span></p></div>
+      </div>
+      <!-- Replace 910000000000 with the gym's WhatsApp number -->
+      <a class="btn wa reveal" href="https://wa.me/910000000000" target="_blank" rel="noopener">WhatsApp enquiry ↗</a>
+      <div class="map reveal" role="img" aria-label="Google Maps placeholder"><div><b>Google Maps placeholder</b>Replace this block with the Google Maps embed &lt;iframe&gt; for the gym's real location.</div></div>
+    </div>
+    <form id="form" class="reveal" novalidate aria-label="Contact form">
+      <div class="row2">
+        <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" required minlength="2"><p class="err">Please enter your name (at least 2 characters).</p></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required inputmode="tel"><p class="err">Enter a valid phone number (8–15 digits).</p></div>
+      </div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><p class="err">Please enter a valid email address.</p></div>
+      <div class="field"><label for="interest">I'm interested in</label><select id="interest" name="interest" required><option value="">Select an option</option><option>Basic Plan</option><option>Standard Plan</option><option>Premium Plan</option><option>Strength Training</option><option>Weight Training</option><option>Personal Training</option><option>Functional Fitness</option><option>Cardio Training</option><option>Other</option></select><p class="err">Please choose an option.</p></div>
+      <div class="field"><label for="message">Message</label><textarea id="message" name="message" required minlength="10"></textarea><p class="err">Please write a message (at least 10 characters).</p></div>
+      <button class="btn primary" type="submit">Send message <span class="arr">→</span></button>
+      <p class="form-ok" id="formOk" role="status">Thanks! (Demo) — connect this form to a backend or a service such as Formspree to receive messages.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot">
+      <div><a class="logo" href="#home">IRON<span>FORGE</span></a><p>Premium performance training. Demo branding — replace with the gym's real name and logo.</p></div>
+      <div><h4>Quick links</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#facilities">Facilities</a></li><li><a href="#programs">Programs</a></li><li><a href="#trainers">Trainers</a></li><li><a href="#membership">Membership</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+910000000000">+91 00000 00000</a></li><li>info@yourgym.example</li><li>Your Gym Address, City</li></ul></div>
+      <div><h4>Follow us</h4><div class="social"><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram (demo link)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook (demo link)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube (demo link)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg></a></div></div>
+    </div>
+    <div class="copy"><span>© <span id="year">2026</span> IRONFORGE (demo). All rights reserved.</span><span>Demo website — all content is placeholder.</span></div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Previous image">‹</button>
+  <img id="lbImg" alt="">
+  <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Next image">›</button>
+  <div class="lb-count" id="lbCount"></div>
+</div>
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
