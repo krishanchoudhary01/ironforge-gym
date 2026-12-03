@@ -133,29 +133,89 @@
     }
   });
 
-  /* Form validation */
+  /* Form validation + Web3Forms submission */
   var form = $('#form');
+
   function check(f) {
-    var el = $('input,select,textarea', f), v = el.value.trim(), ok = true;
+    var el = $('input,select,textarea', f);
+    var v = el.value.trim();
+    var ok = true;
+
     if (el.required && !v) ok = false;
     else if (el.minLength > 0 && v.length < el.minLength) ok = false;
-    else if (el.type === 'email') ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
-    else if (el.type === 'tel') { var d = v.replace(/\D/g, ''); ok = d.length >= 8 && d.length <= 15 && /^[+\d\s()-]+$/.test(v); }
+    else if (el.type === 'email') {
+      ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    } else if (el.type === 'tel') {
+      var d = v.replace(/\D/g, '');
+      ok = d.length >= 8 && d.length <= 15 &&
+           /^[+\d\s()-]+$/.test(v);
+    }
+
     f.classList.toggle('invalid', !ok);
-    el.setAttribute('aria-invalid', !ok);
+    el.setAttribute('aria-invalid', String(!ok));
     return ok;
   }
+
   $$('.field', form).forEach(function (f) {
-    $('input,select,textarea', f).addEventListener('blur', function () { check(f); });
-    $('input,select,textarea', f).addEventListener('input', function () { if (f.classList.contains('invalid')) check(f); });
+    var el = $('input,select,textarea', f);
+    el.addEventListener('blur', function () { check(f); });
+    el.addEventListener('input', function () {
+      if (f.classList.contains('invalid')) check(f);
+    });
   });
-  form.addEventListener('submit', function (e) {
+
+  form.addEventListener('submit', async function (e) {
     e.preventDefault();
-    var bad = $$('.field', form).filter(function (f) { return !check(f); });
-    var ok = $('#formOk');
-    if (bad.length) { ok.classList.remove('show'); $('input,select,textarea', bad[0]).focus(); return; }
-    ok.classList.add('show'); form.reset();
+
+    var bad = $$('.field', form).filter(function (f) {
+      return !check(f);
+    });
+    var status = $('#formOk');
+    var submitBtn = $('button[type="submit"]', form);
+    var originalText = submitBtn.innerHTML;
+
+    if (bad.length) {
+      status.classList.remove('show');
+      $('input,select,textarea', bad[0]).focus();
+      return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending...';
+    status.classList.remove('show');
+    status.textContent = '';
+
+    try {
+      var response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: new FormData(form)
+      });
+      var result = await response.json();
+
+      if (!response.ok || !result.success) {
+        throw new Error(result.message || 'Submission failed.');
+      }
+
+      status.textContent =
+        'Thanks! Your enquiry has been submitted. We will contact you soon.';
+      status.classList.add('show');
+      form.reset();
+
+      $$('.field', form).forEach(function (f) {
+        f.classList.remove('invalid');
+        $('input,select,textarea', f).removeAttribute('aria-invalid');
+      });
+    } catch (error) {
+      status.textContent =
+        'Sorry, your enquiry could not be sent. Please try again.';
+      status.classList.add('show');
+      console.error('Web3Forms error:', error);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalText;
+    }
   });
+
   $('#year').textContent = new Date().getFullYear();
 
   /* GSAP animations (progressive: site works without the CDN) */

@@ -205,6 +205,9 @@
       <div class="map reveal" role="img" aria-label="Google Maps placeholder"><div><b>Google Maps placeholder</b>Replace this block with the Google Maps embed &lt;iframe&gt; for the gym's real location.</div></div>
     </div>
     <form id="form" class="reveal" novalidate aria-label="Contact form">
+      <input type="hidden" name="access_key" value="bdde8109-3c38-4f99-99df-4697b63f8237">
+      <input type="hidden" name="subject" value="New IRONFORGE Gym Website Enquiry">
+      <input type="hidden" name="from_name" value="IRONFORGE Website">
       <div class="row2">
         <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" required minlength="2"><p class="err">Please enter your name (at least 2 characters).</p></div>
         <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required inputmode="tel"><p class="err">Enter a valid phone number (8–15 digits).</p></div>
@@ -213,7 +216,7 @@
       <div class="field"><label for="interest">I'm interested in</label><select id="interest" name="interest" required><option value="">Select an option</option><option>Basic Plan</option><option>Standard Plan</option><option>Premium Plan</option><option>Strength Training</option><option>Weight Training</option><option>Personal Training</option><option>Functional Fitness</option><option>Cardio Training</option><option>Other</option></select><p class="err">Please choose an option.</p></div>
       <div class="field"><label for="message">Message</label><textarea id="message" name="message" required minlength="10"></textarea><p class="err">Please write a message (at least 10 characters).</p></div>
       <button class="btn primary" type="submit">Send message <span class="arr">→</span></button>
-      <p class="form-ok" id="formOk" role="status">Thanks! (Demo) — connect this form to a backend or a service such as Formspree to receive messages.</p>
+      <p class="form-ok" id="formOk" role="status">Thanks! Your enquiry has been submitted. We will contact you soon.</p>
     </form>
   </div>
 </section>
